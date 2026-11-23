@@ -1,0 +1,23 @@
+@font-face {
+    font-family: "Red Rose";
+    src: url("../../fonts/RedRose-Variable.ttf") format("truetype");
+    font-weight: 300 700;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Afacad Flux";
+    src: url("../../fonts/AfacadFlux-Variable.ttf") format("truetype");
+    font-weight: 400 700;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Baloo 2";
+    src: url("../../fonts/Baloo2-Variable.ttf") format("truetype");
+    font-weight: 400 800;
+    font-style: normal;
+    font-display: swap;
+}

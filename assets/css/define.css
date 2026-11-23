@@ -1,0 +1,250 @@
+:root {
+    --white: #ffffff;
+    --black: #000000;
+    --ink: #0a0b0f;
+    --purple: #7e53a4;
+    --font-display: "Red Rose", serif;
+    --font-caption: "Afacad Flux", sans-serif;
+    --shadow-card: 0.3646vw 0.5208vw 0.4062vw rgba(0, 0, 0, 0.13);
+    --shadow-panel: 0.4167vw 0.4167vw 0.8750vw rgba(0, 0, 0, 0.25);
+}
+
+body {
+    background-color: var(--white);
+}
+
+#langSelect {
+    top: 1.7932vw;
+}
+
+/* ---------- Background decoration ---------- */
+
+.stage-grain {
+    left: -7.3900%;
+    top: -9.2648%;
+    width: 114.7865%;
+    mix-blend-mode: soft-light;
+    opacity: 0.56;
+    pointer-events: none;
+}
+
+.rings-left {
+    left: -13.4100%;
+    top: 18.3819%;
+    width: 49.5470%;
+}
+
+.rings-right {
+    left: 76.0400%;
+    top: 18.3819%;
+    width: 49.5470%;
+}
+
+.dots-top {
+    left: 85.5208%;
+    top: 11.6201%;
+    width: 11.3651%;
+}
+
+.dots-bottom {
+    left: 3.0099%;
+    top: 87.0833%;
+    width: 11.3651%;
+}
+
+.plus-top {
+    left: 8.6901%;
+    top: 14.2596%;
+    width: 2.3274%;
+}
+
+.plus-bottom {
+    left: 88.4198%;
+    top: 87.9141%;
+    width: 2.3274%;
+}
+
+.stage-frame {
+    position: absolute;
+    left: 1.6057%;
+    top: 0;
+    bottom: 0;
+    width: 96.8601%;
+    border: 0.2084vw solid var(--white);
+    border-radius: 1.8750vw;
+    pointer-events: none;
+}
+
+/* ---------- Home and back buttons ---------- */
+
+.home-button {
+    position: absolute;
+    left: 3.1615%;
+    top: 2.6222%;
+    width: 4.5833%;
+    line-height: 0;
+}
+
+.home-button img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* ---------- Title bar ---------- */
+
+.title-bar-glass {
+    left: 26.9323%;
+    top: 1.8812%;
+    width: 45.4333%;
+}
+
+.title-bar-tile {
+    position: absolute;
+    left: 28.4161%;
+    top: 3.3242%;
+    width: 6.4535%;
+    background-color: var(--white);
+    border-radius: 0.9896vw;
+    box-shadow: 0 0 0.5312vw rgba(0, 0, 0, 0.25);
+    font-family: var(--font-display);
+    font-size: 6.6667vw;
+    line-height: 6.5929vw;
+    text-align: center;
+    color: var(--purple);
+}
+
+.title-bar-text {
+    position: absolute;
+    left: 33.0880%;
+    top: 5.2512%;
+    width: 40.0000%;
+    font-family: var(--font-display);
+    font-weight: 400;
+    font-size: 3.6458vw;
+    line-height: 4.5536vw;
+    text-align: center;
+    white-space: nowrap;
+    color: var(--black);
+}
+
+/* ---------- Slider (Swiper, vertical) ---------- */
+
+.image-card {
+    position: absolute;
+    left: 7.6510%;
+    top: 27.0536%;
+    width: 31.1714%;
+    padding: 0.6117vw;
+    background-color: var(--white);
+    border-radius: 4.6354vw;
+    box-shadow: var(--shadow-panel);
+    line-height: 0;
+}
+
+.text-card {
+    position: absolute;
+    left: 43.8312%;
+    top: 35.6144%;
+    width: 48.2523%;
+    border: 0.2084vw solid var(--white);
+    border-radius: 1.2500vw;
+    box-shadow: var(--shadow-panel);
+    line-height: 0;
+}
+
+.image-swiper,
+.text-swiper {
+    position: relative;
+    width: 100%;
+}
+
+.image-swiper {
+    border-radius: 4.2708vw;
+}
+
+.text-swiper {
+    border-radius: 0.6771vw;
+}
+
+.swiper-spacer {
+    width: 100%;
+    height: auto;
+    display: block;
+    visibility: hidden;
+}
+
+.image-swiper > .swiper-wrapper,
+.text-swiper > .swiper-wrapper {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+}
+
+.slide-photo {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.text-swiper .swiper-slide {
+    display: flex;
+    align-items: center;
+}
+
+.slide-copy {
+    width: 95.35%;
+    text-align: center;
+    margin-left: 2.283%;
+    font-family: var(--font-display);
+    font-weight: 400;
+    font-size: 3.1250vw;
+    line-height: 3.9062vw;
+    color: var(--black);
+}
+
+/* ---------- Slider arrows (up = next, down = previous) ---------- */
+
+.slider-arrow {
+    position: absolute;
+    width: 3.3984%;
+    line-height: 0;
+    cursor: pointer;
+    transform-origin: 48.68% 47.69%;
+    transition: opacity 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.slider-arrow img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* Down arrow = next slide, up arrow = previous slide. */
+
+.btn-next {
+    left: 93.6063%;
+    top: 56.1490%;
+    transform: rotate(90deg);
+}
+
+.btn-prev {
+    left: 93.6063%;
+    top: 47.6777%;
+    transform: rotate(-90deg);
+}
+
+.slider-arrow.swiper-button-disabled {
+    opacity: 0.5;
+    cursor: default;
+    pointer-events: none;
+}
+
+/* The title is centred on the middle of its glass bar, so one-line and two-line titles in any language sit in the middle. */
+
+.title-bar-text {
+    top: 9.8660%;
+    transform: translateY(-50%);
+}

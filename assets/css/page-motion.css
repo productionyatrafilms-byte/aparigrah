@@ -1,0 +1,80 @@
+/* Page entrance — shared by every content page.
+   The title bar drops in from the top; the visuals and text content rise from the bottom.
+   The individual `translate` property is used so existing transforms (arrow rotation) are untouched.
+   The stage clips overflow, so elements appear to enter from the edge of the artwork. */
+
+.title-bar-glass,
+.title-bar-tile,
+.title-bar-text,
+.pranam-title {
+    animation: enter-from-top 1.3s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.image-card,
+.text-card,
+.photo-swiper,
+.oval-card,
+.tag-pill,
+.label-pill,
+.caption-window,
+.icon-check,
+.icon-cross,
+.divider,
+.slider-arrow,
+.carousel-arrow,
+.nav-button,
+.pranam-card,
+.pranam-disc,
+.pranam-ring,
+.pranam-video,
+.home-pill {
+    animation: enter-from-bottom 1.6s cubic-bezier(0.22, 1, 0.36, 1) 0.2s both;
+}
+
+@keyframes enter-from-top {
+    from {
+        translate: 0 -22vw;
+    }
+
+    to {
+        translate: 0 0;
+    }
+}
+
+@keyframes enter-from-bottom {
+    from {
+        translate: 0 62vw;
+    }
+
+    to {
+        translate: 0 0;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .title-bar-glass,
+    .title-bar-tile,
+    .title-bar-text,
+    .pranam-title,
+    .nav-button,
+    .pranam-card,
+    .pranam-disc,
+    .pranam-ring,
+    .pranam-video,
+    .home-pill,
+    .image-card,
+    .text-card,
+    .photo-swiper,
+    .oval-card,
+    .tag-pill,
+    .label-pill,
+    .caption-window,
+    .icon-check,
+    .icon-cross,
+    .divider,
+    .slider-arrow,
+    .carousel-arrow {
+        animation: none;
+    }
+}
