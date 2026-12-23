@@ -254,8 +254,21 @@ body {
     pointer-events: none;
 }
 
+/* long captions may run below the swiper box, so it must not clip them; only the active slide's text is shown,
+   otherwise the neighbouring slide's text would show through outside the box */
+.caption-swiper {
+    overflow: visible;
+}
+
 .caption-swiper .swiper-slide {
     position: relative;
+    opacity: 0;
+}
+
+/* the old caption disappears at once and the new one fades in, so two are never on screen together */
+.caption-swiper .swiper-slide-active {
+    opacity: 1;
+    transition: opacity 0.4s ease 0.3s;
 }
 
 .caption-left,
