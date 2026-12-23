@@ -266,6 +266,8 @@ body {
     height: auto;
     display: block;
     border-radius: 4.2708vw;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
 }
 
 .slide-copy-note {

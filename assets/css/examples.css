@@ -175,6 +175,8 @@ body {
     width: 100%;
     height: auto;
     display: block;
+    aspect-ratio: 1560 / 943;
+    object-fit: cover;
 }
 
 /* ---------- Arrows (right = next, left = previous) ---------- */

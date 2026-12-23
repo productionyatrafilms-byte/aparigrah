@@ -39,6 +39,8 @@
         }
     }
 
+    bindSlideVideos(photoSwiper);
+
     photoSwiper.on("slideChange", function () {
         playSound(swiperAudio);
         textSwiper.slideTo(photoSwiper.activeIndex);

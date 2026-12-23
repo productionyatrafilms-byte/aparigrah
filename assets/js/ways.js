@@ -43,6 +43,8 @@
         });
     }
 
+    bindSlideVideos(imageSwiper);
+
     imageSwiper.on("slideChange", function () {
         playSound(swiperAudio);
         stackCards();

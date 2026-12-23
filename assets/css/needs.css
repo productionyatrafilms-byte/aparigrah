@@ -232,6 +232,8 @@ body {
     height: auto;
     display: block;
     margin: -0.5291% 0 0 -1.1499%;
+    aspect-ratio: 1600 / 893;
+    object-fit: cover;
 }
 
 .label-swiper .swiper-slide {

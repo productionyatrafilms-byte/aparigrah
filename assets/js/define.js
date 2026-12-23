@@ -32,6 +32,8 @@ function initDefineSlider() {
     imageSwiper.controller.control = textSwiper;
     textSwiper.controller.control = imageSwiper;
 
+    bindSlideVideos(imageSwiper);
+
     imageSwiper.on("slideChange", function () {
         playSound(swiperAudio);
     });

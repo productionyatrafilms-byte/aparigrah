@@ -91,6 +91,8 @@
         applyLock();
     });
 
+    bindSlideVideos(photoSwiper);
+
     photoSwiper.on("slideChange", function () {
         playSound(swiperAudio);
         updateQuoteSlide();

@@ -92,3 +92,29 @@ document.querySelectorAll(".back-button, .home-button, .home-pill").forEach(func
         }
     });
 });
+
+/* Only the video on the active slide preloads and plays; the others are paused with preload none. */
+function bindSlideVideos(swiper) {
+    function update() {
+        swiper.slides.forEach(function (slide, index) {
+            var video = slide.querySelector("video");
+            if (!video) {
+                return;
+            }
+            if (index === swiper.activeIndex) {
+                video.preload = "auto";
+                video.muted = true;
+                var attempt = video.play();
+                if (attempt !== undefined) {
+                    attempt.catch(function () { });
+                }
+            } else {
+                video.preload = "none";
+                video.pause();
+            }
+        });
+    }
+
+    swiper.on("slideChange", update);
+    update();
+}
